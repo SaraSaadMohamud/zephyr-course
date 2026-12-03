@@ -1,0 +1,14 @@
+source "Kconfig.zephyr"
+
+menu "Application Configuration"
+
+config APP_HEARTBEAT_PERIOD_MS
+    int "Heartbeat LED period (ms)"
+    default 500
+    range 100 2000
+    help
+        Time between heartbeat LED toggles in milliseconds.
+
+endmenu
+
+rsource "drivers/led_sensor/Kconfig"
