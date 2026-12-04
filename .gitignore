@@ -1,7 +1,19 @@
+# Build
 build/
+build
+
+# Python virtual environment
 .venv/
+
+# West files
 .west/
+.west
+deps
+
+# IDE settings
 .vscode/
 .idea/
+
+# Temporary files
 *.swp
 *~
