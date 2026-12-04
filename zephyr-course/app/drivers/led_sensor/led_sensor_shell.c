@@ -177,7 +177,7 @@ SHELL_STATIC_SUBCMD_SET_CREATE(
                   NULL,
                   "Set sensor enabled state (0 or 1)",
                   cmd_sensor_set, 
-                  1, 
+                  2,
                   0),
 
     SHELL_SUBCMD_SET_END
